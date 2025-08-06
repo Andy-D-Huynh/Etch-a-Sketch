@@ -9,4 +9,15 @@ for (let i = 0; i < 16; i++){
 }
 
 const squares = document.querySelectorAll(".square")
-squares.forEach()
+const squaresArr = [...squares]
+// function changeColor(square) {
+//     square.style.backgroundColor =
+// }
+// squaresArr.forEach((square) => {
+//     square.addEventListener("mouseenter" , () => {
+//         square.addEventListener("mouseleave", () => {
+//             square.
+//         })
+//     })
+// })
+
