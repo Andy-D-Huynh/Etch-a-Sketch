@@ -6,4 +6,10 @@ body {
     display: flex;
     flex-wrap: wrap;
     flex: 1;
+    height: 100vh;
+}
+
+div {
+    display: flex;
+    flex: 1;
 }
