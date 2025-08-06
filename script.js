@@ -7,3 +7,5 @@ for (let i = 0; i < 16; i++){
         container.appendChild(square)
     }
 }
+
+const squares = document.querySelectorAll(".square")
