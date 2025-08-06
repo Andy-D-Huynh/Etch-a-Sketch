@@ -1,5 +1,6 @@
 body {
     display:flex;
+    margin : 0;
 }
 
 #container {
@@ -7,6 +8,7 @@ body {
     flex-wrap: wrap;
     flex: 1;
     height: 100vh;
+
 }
 
 div {
