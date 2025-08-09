@@ -1,4 +1,9 @@
 const container = document.querySelector("#container")
+const button = document.querySelector("button")
+
+button.addEventListener("click", () => {
+    prompt()
+})
 
 
 for (let i = 0; i < 16; i++){

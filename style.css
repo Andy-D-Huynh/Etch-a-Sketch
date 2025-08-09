@@ -18,7 +18,8 @@ button {
     width: 960px;
 }
 
-div {
+.square {
     display: flex;
-    flex: 1 1 6.25%;
+    aspect-ratio: 1/1;
+    flex: 0 0 calc(100% / 16);
 }
