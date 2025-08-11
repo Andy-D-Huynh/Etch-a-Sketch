@@ -11,7 +11,7 @@ start()
 
 button.addEventListener("click", () => {
     let size = prompt("What size grid? (enter a number)")
-    while (size > 100 || size < 0){
+    while (size > 100 || size < 0 || !Number.isInteger(size)){
         size = prompt("Invalid input! Please enter a number between 0 and 100!")
     }
     removeNodes()
