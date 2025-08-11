@@ -1,33 +1,52 @@
 const container = document.querySelector("#container")
 const button = document.querySelector("button")
 
+
+function start(){
+    makeGrid(16)
+    makeHover()
+}
+
+start()
+
 button.addEventListener("click", () => {
-    prompt("What size grid? (enter a number)")
+    let size = prompt("What size grid? (enter a number)")
+    while (size > 100 || size < 0){
+        size = prompt("Invalid input! Please enter a number between 0 and 100!")
+    }
     removeNodes()
+    makeGrid(size)
+    makeHover()
 })
 
 function removeNodes(){
     while(container.firstChild){
-        container.remove(container.lastChild)
+        container.removeChild(container.lastChild)
     }
 }
 
-for (let i = 0; i < 16; i++){
-    for (let j = 0; j < 16; j++){
-        const square = document.createElement("div")
-        square.classList.add("square")
-        container.appendChild(square)
+function makeGrid(size){
+    container.style.setProperty('--n', size)
+    for (let i = 0; i < size; i++){
+        for (let j = 0; j < size; j++){
+            const square = document.createElement("div")
+            square.classList.add("square")
+            container.appendChild(square)
+        }
     }
 }
-
-const squares = document.querySelectorAll(".square")
-const squaresArr = [...squares]
-function changeColor(square) {
-    square.style.backgroundColor = "black";
-}
-squaresArr.forEach((square) => {
+function makeHover(){
+    const squares = document.querySelectorAll(".square")
+    const squaresArr = [...squares]
+    squaresArr.forEach((square) => {
     square.addEventListener("mouseenter" , () => {
         changeColor(square)
     })
 })
+
+}
+
+function changeColor(square) {
+    square.style.backgroundColor = "black";
+}
 
