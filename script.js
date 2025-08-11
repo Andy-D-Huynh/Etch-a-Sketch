@@ -2,9 +2,15 @@ const container = document.querySelector("#container")
 const button = document.querySelector("button")
 
 button.addEventListener("click", () => {
-    prompt()
+    prompt("What size grid? (enter a number)")
+    removeNodes()
 })
 
+function removeNodes(){
+    while(container.firstChild){
+        container.remove(container.lastChild)
+    }
+}
 
 for (let i = 0; i < 16; i++){
     for (let j = 0; j < 16; j++){
